@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Helper Robot Simulation</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="brain.png">
+  </head>
+  <body>
+    <br><br><br>
+    <img src="brain.png" class="image">
+    <div class="wrap">
+      <div id="user-setup" class="card" style="padding:20px; text-align:center;">
+        <h2>👋 Welcome to AI Break Buddy</h2>
+        <p>Please enter your name to start:</p>
+        <input id="username" type="text" placeholder="Enter your name" style="padding:10px; border-radius:8px; border:none; width:60%; font-size:16px;">
+        <button id="startBtn" style="margin:10px; padding:10px 16px; border:none; border-radius:8px; background:#38bdf8; color:#00283a; font-weight:bold; cursor:pointer;">Start</button>
+      </div>
+      <div id="mainApp" style="display:none;">
+      <h1>
+        <img class="wrapimage" src="brain.png"/> <span>Helper Robot Simulation</span> <span class="pill"></span>
+      </h1>
+      <div class="app">
+        <!-- Chat -->
+        <div class="card chat">
+          <div id="log" class="chat-log"></div>
+          <form id="form" class="chat-input">
+            <input
+              id="inp"
+              type="text"
+              placeholder="Type your message..."
+            />
+            <button type="submit">Send</button>
+          </form>
+        </div>
+        <!-- Sidebar -->
+        <div class="card side">
+          <h3>⏰ Active Reminders</h3>
+          <div id="reminders"></div>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <!-- Firebase v8 (needed for firebase.database()) -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
